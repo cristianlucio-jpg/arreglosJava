@@ -3,7 +3,7 @@ package ejercicio05;
 import java.util.Scanner;
 
 /**
- * Clase urbanizacion.
+ * Clase casasPorManzana.
  * 
  * Objetivo: Registrar el número de casas por manzana en una urbanización.
  * 
@@ -16,14 +16,14 @@ import java.util.Scanner;
  * 
  * @author Cristian Alexis Lucio Narváez
  */
-public class urbanizacion {
+public class casasPorManzana {
 
     /**
      * Método principal que ejecuta el programa.
      * 
      * Este método solicita al usuario la cantidad de manzanas y casas,
      * luego registra los números de cada casa y finalmente muestra
-     * el listado completo por manzana.
+     * el listado completo por manzanas.
      * 
      * @param args argumentos de línea de comandos
      */
@@ -31,26 +31,26 @@ public class urbanizacion {
         Scanner teclado = new Scanner(System.in);
 
         System.out.print("Ingrese cantidad de manzanas: ");
-        int manzanas = teclado.nextInt();
+        int cantidadManzanas = teclado.nextInt();
 
         System.out.print("Ingrese cantidad de casas por manzana: ");
-        int casas = teclado.nextInt();
+        int cantidadCasas = teclado.nextInt();
 
-        int[][] urbanizacion = new int[manzanas][casas];
+        int[][] casasPorManzana = new int[cantidadManzanas][cantidadCasas];
 
         // Se leen los números de cada casa
-        for (int i = 0; i < manzanas; i++) {
-            for (int j = 0; j < casas; j++) {
-                System.out.print("Ingrese número de casa en manzana " + (i + 1) + ", casa " + (j + 1) + ": ");
-                urbanizacion[i][j] = teclado.nextInt();
+        for (int indiceManzana = 0; indiceManzana < cantidadManzanas; indiceManzana++) {
+            for (int indiceCasa = 0; indiceCasa < cantidadCasas; indiceCasa++) {
+                System.out.print("Ingrese número de casa en manzana " + (indiceManzana + 1) + ", casa " + (indiceCasa + 1) + ": ");
+                casasPorManzana[indiceManzana][indiceCasa] = teclado.nextInt();
             }
         }
 
         // Se muestra el listado de casas por manzana
         System.out.println("Listado de casas por manzana:");
-        for (int i = 0; i < manzanas; i++) {
-            for (int j = 0; j < casas; j++) {
-                System.out.print(urbanizacion[i][j] + " ");
+        for (int indiceManzana = 0; indiceManzana < cantidadManzanas; indiceManzana++) {
+            for (int indiceCasa = 0; indiceCasa < cantidadCasas; indiceCasa++) {
+                System.out.print(casasPorManzana[indiceManzana][indiceCasa] + " ");
             }
             System.out.println();
         }

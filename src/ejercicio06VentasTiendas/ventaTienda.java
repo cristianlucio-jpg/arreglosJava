@@ -5,7 +5,7 @@ import java.util.Scanner;
 /**
  * Clase ventasTiendas.
  * 
- * Objetivo: Registrar ventas de varias tiendas y calcular el total.
+ * Objetivo: Registrar ventas de varias cantidadTiendas y calcular el total.
  * 
  * Contenido temático:
  * - Arreglos bidimensionales: permiten almacenar ventas por tienda y día.
@@ -17,7 +17,7 @@ import java.util.Scanner;
  * 
  * @author Cristian Alexis Lucio Narváez
  */
-public class ventasTiendas {
+public class ventaTienda {
 
     /**
      * Método principal que ejecuta el programa.
@@ -31,26 +31,26 @@ public class ventasTiendas {
         Scanner teclado = new Scanner(System.in);
 
         System.out.print("Ingrese cantidad de tiendas: ");
-        int tiendas = teclado.nextInt();
+        int cantidadTiendas = teclado.nextInt();
 
         System.out.print("Ingrese cantidad de días: ");
-        int dias = teclado.nextInt();
+        int cantidadDia = teclado.nextInt();
 
-        double[][] ventas = new double[tiendas][dias];
+        double[][] ventas = new double[cantidadTiendas][cantidadDia];
 
         // Se leen las ventas por tienda y día
-        for (int i = 0; i < tiendas; i++) {
-            for (int j = 0; j < dias; j++) {
-                System.out.print("Ingrese venta de tienda " + (i + 1) + " en día " + (j + 1) + ": ");
-                ventas[i][j] = teclado.nextDouble();
+        for (int indiceTienda = 0; indiceTienda < cantidadTiendas; indiceTienda++) {
+            for (int indiceDia = 0; indiceDia < cantidadDia; indiceDia++) {
+                System.out.print("Ingrese venta de cantidadTiendas " + (indiceTienda + 1) + " en día " + (indiceDia + 1) + ": ");
+                ventas[indiceTienda][indiceDia] = teclado.nextDouble();
             }
         }
 
         // Se calcula el total de ventas
         double totalVentas = 0;
-        for (int i = 0; i < tiendas; i++) {
-            for (int j = 0; j < dias; j++) {
-                totalVentas += ventas[i][j];
+        for (int indiceTienda = 0; indiceTienda < cantidadTiendas; indiceTienda++) {
+            for (int indiceDia = 0; indiceDia < cantidadDia; indiceDia++) {
+                totalVentas += ventas[indiceTienda][indiceDia];
             }
         }
 

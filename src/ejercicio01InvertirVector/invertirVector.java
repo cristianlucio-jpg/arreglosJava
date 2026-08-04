@@ -33,18 +33,21 @@ public class invertirVector {
         System.out.print("Ingrese la cantidad de elementos: ");
         int cantidadElementos = teclado.nextInt();
 
-        int[] vector = new int[cantidadElementos];
+        double[] vector = new double[cantidadElementos];
+        
+        System.out.println("numero [decimal(,)/ entero]");
 
         // Se leen los elementos y se almacenan en el vector
-        for (int i = 0; i < cantidadElementos; i++) {
-            System.out.print("Ingrese elemento " + (i + 1) + ": ");
-            vector[i] = teclado.nextInt();
+        for (int indiceElemento = 0; indiceElemento < cantidadElementos; indiceElemento++) {
+            
+            System.out.print("Ingrese elemento " + (indiceElemento + 1) + ": ");
+            vector[indiceElemento] = teclado.nextDouble();
         }
 
         // Se muestran los elementos en orden inverso
         System.out.println("Vector invertido:");
-        for (int i = cantidadElementos - 1; i >= 0; i--) {
-            System.out.print(vector[i] + " ");
+        for (int indiceElemento = cantidadElementos - 1; indiceElemento >= 0; indiceElemento--) {
+            System.out.print(vector[indiceElemento] + " ");
         }
 
         teclado.close(); // Buen hábito: cerrar el recurso Scanner

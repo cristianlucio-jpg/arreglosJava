@@ -22,9 +22,9 @@ Forma parte de un portafolio académico y profesional orientado a la práctica d
 | **invertirVector**     | `invertirVector.java`     | Invierte el orden de los elementos de un arreglo. |
 | **mayorElementoVector**| `mayorElementoVector.java`| Encuentra el valor máximo en un arreglo. |
 | **matrizDiagonal**     | `matrizDiagonal.java`     | Trabaja con matrices y diagonales principales. |
-| **sumarFilasColumnas** | `sumarFilasColumnas.java` | Suma elementos por filas y columnas en una matriz. |
-| **urbanizacion**       | `urbanizacion.java`       | Aplica arreglos en un caso de urbanización. |
-| **ventasTiendas**      | `ventasTiendas.java`      | Gestiona ventas en múltiples tiendas usando arreglos. |
+| **sumaFilasColumna** | `sumaFilaColumna.java` | Suma elementos por filas y columnas en una matriz. |
+| **CasasPorManzana**       | `casasPorManzana.java`       | Aplica arreglos en un caso de urbanización. |
+| **ventaTienda**      | `ventaTienda.java`      | Gestiona ventas en múltiples tiendas usando arreglos. |
 
 ---
 
@@ -44,9 +44,11 @@ arreglosJava/
 │   ├── ejercicio01InvertirVector/invertirVector.java
 │   ├── ejercicio02MayorElementoVector/mayorElementoVector.java
 │   ├── ejercicio03MatrizDiagonal/matrizDiagonal.java
-│   ├── ejercicio04SumarFilasColumnas/sumarFilasColumnas.java
-│   ├── ejercicio05Urbanizacion/urbanizacion.java
-│   └── ejercicio06VentasTiendas/ventasTiendas.java
+│   ├── ejercicio04SumaFilaColumna/sumaFilaColumna.java
+│   ├── ejercicio05CasasPorManzana/casasPorManzana.java
+│   └── ejercicio06VentaTienda/ventaTienda.java
+├── .gitignore
+├── LICENSE
 └── README.md
 
 Autor

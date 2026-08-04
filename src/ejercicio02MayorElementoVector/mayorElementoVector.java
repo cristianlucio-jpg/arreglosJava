@@ -10,7 +10,7 @@ import java.util.Scanner;
  * Contenido temático:
  * - Arreglos unidimensionales: permiten almacenar múltiples valores.
  * - Ciclos for: recorren los elementos para lectura y comparación.
- * - Comparaciones: determinan el mayor valor.
+ * - Comparaciones: determinan el mayorElemento valor.
  * 
  * Ejemplo:
  * Ingrese: [4, 9, 2] → Resultado: 9
@@ -34,26 +34,28 @@ public class mayorElementoVector {
         System.out.print("Ingrese la cantidad de elementos: ");
         int cantidadElementos = teclado.nextInt();
 
-        int[] vector = new int[cantidadElementos];
+        double[] vector = new double[cantidadElementos];
+
+        System.out.println("numero [decimal(,)/ entero]");
 
         // Se leen los elementos y se almacenan en el vector
-        for (int i = 0; i < cantidadElementos; i++) {
-            System.out.print("Ingrese elemento " + (i + 1) + ": ");
-            vector[i] = teclado.nextInt();
+        for (int indiceElemento = 0; indiceElemento < cantidadElementos; indiceElemento++) {
+            System.out.print("Ingrese elemento " + (indiceElemento + 1) + ": ");
+            vector[indiceElemento] = teclado.nextDouble();
         }
 
         // Se inicializa el mayor con el primer elemento
-        int mayor = vector[0];
+        double mayorElemento = vector[0];
 
         // Se recorre el vector comparando cada elemento
-        for (int i = 1; i < cantidadElementos; i++) {
-            if (vector[i] > mayor) {
-                mayor = vector[i];
+        for (int indiceElemento = 1; indiceElemento < cantidadElementos; indiceElemento++) {
+            if (vector[indiceElemento] > mayorElemento) {
+                mayorElemento = vector[indiceElemento];
             }
         }
 
         // Se muestra el resultado final
-        System.out.println("El mayor elemento es: " + mayor);
+        System.out.println("El mayorElemento elemento es: " + mayorElemento);
 
         teclado.close(); // Buen hábito: cerrar el recurso Scanner
     }
