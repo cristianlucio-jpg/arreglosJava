@@ -34,7 +34,7 @@ public class ventaTienda {
         int cantidadTiendas = teclado.nextInt();
 
         System.out.print("Ingrese cantidad de días: ");
-        int cantidadDia = teclado.nextInt();
+        int cantidadDias = teclado.nextInt();
 
         double[][] ventas = new double[cantidadTiendas][cantidadDias];
 
