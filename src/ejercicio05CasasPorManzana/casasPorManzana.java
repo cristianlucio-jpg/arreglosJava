@@ -41,7 +41,7 @@ public class casasPorManzana {
         // Se leen los números de cada casa
         for (int indiceManzana = 0; indiceManzana < cantidadManzanas; indiceManzana++) {
             for (int indiceCasa = 0; indiceCasa < cantidadCasas; indiceCasa++) {
-                System.out.print("Ingrese número de casa en manzana " + (indiceManzana + 1) + ", casa " + (indiceCasa + 1) + ": ");
+                System.out.print("Ingrese direccion(número) de casa en manzana " + (indiceManzana + 1) + ", casa " + (indiceCasa + 1) + ": ");
                 casasPorManzana[indiceManzana][indiceCasa] = teclado.nextInt();
             }
         }
