@@ -36,11 +36,11 @@ public class ventaTienda {
         System.out.print("Ingrese cantidad de días: ");
         int cantidadDia = teclado.nextInt();
 
-        double[][] ventas = new double[cantidadTiendas][cantidadDia];
+        double[][] ventas = new double[cantidadTiendas][cantidadDias];
 
         // Se leen las ventas por tienda y día
         for (int indiceTienda = 0; indiceTienda < cantidadTiendas; indiceTienda++) {
-            for (int indiceDia = 0; indiceDia < cantidadDia; indiceDia++) {
+            for (int indiceDia = 0; indiceDia < cantidadDias; indiceDia++) {
                 System.out.print("Ingrese venta de cantidadTiendas " + (indiceTienda + 1) + " en día " + (indiceDia + 1) + ": ");
                 ventas[indiceTienda][indiceDia] = teclado.nextDouble();
             }
@@ -49,7 +49,7 @@ public class ventaTienda {
         // Se calcula el total de ventas
         double totalVentas = 0;
         for (int indiceTienda = 0; indiceTienda < cantidadTiendas; indiceTienda++) {
-            for (int indiceDia = 0; indiceDia < cantidadDia; indiceDia++) {
+            for (int indiceDia = 0; indiceDia < cantidadDias; indiceDia++) {
                 totalVentas += ventas[indiceTienda][indiceDia];
             }
         }
