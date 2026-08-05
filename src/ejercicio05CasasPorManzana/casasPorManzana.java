@@ -35,20 +35,23 @@ public class casasPorManzana {
 
         System.out.print("Ingrese cantidad de casas por manzana: ");
         int cantidadCasas = teclado.nextInt();
+        teclado.nextLine(); // limpiar buffer antes de leer Strings
 
-        int[][] casasPorManzana = new int[cantidadManzanas][cantidadCasas];
+        String[][] casasPorManzana = new String[cantidadManzanas][cantidadCasas];
 
-        // Se leen los números de cada casa
+        // Se leen las direcciones de cada casa
         for (int indiceManzana = 0; indiceManzana < cantidadManzanas; indiceManzana++) {
             for (int indiceCasa = 0; indiceCasa < cantidadCasas; indiceCasa++) {
-                System.out.print("Ingrese direccion(número) de casa en manzana " + (indiceManzana + 1) + ", casa " + (indiceCasa + 1) + ": ");
-                casasPorManzana[indiceManzana][indiceCasa] = teclado.nextInt();
+                System.out.print("Ingrese dirección (Cl n / # n - n) de casa en manzana " 
+                                 + (indiceManzana + 1) + ", casa " + (indiceCasa + 1) + ": ");
+                casasPorManzana[indiceManzana][indiceCasa] = teclado.nextLine();
             }
         }
 
         // Se muestra el listado de casas por manzana
         System.out.println("Listado de casas por manzana:");
         for (int indiceManzana = 0; indiceManzana < cantidadManzanas; indiceManzana++) {
+            System.out.print("Manzana " + (indiceManzana + 1) + ": ");
             for (int indiceCasa = 0; indiceCasa < cantidadCasas; indiceCasa++) {
                 System.out.print(casasPorManzana[indiceManzana][indiceCasa] + " ");
             }
@@ -58,3 +61,4 @@ public class casasPorManzana {
         teclado.close(); // Buen hábito: cerrar el recurso Scanner
     }
 }
+
