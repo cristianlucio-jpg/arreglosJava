@@ -46,7 +46,7 @@ Forma parte de un portafolio académico y profesional orientado a la práctica d
 ```text
 arreglosJava/
 ├── src/
-│   ├── ejercicio01InvertirVector/invertirVector.java
+│   ├── ejercicio01VectorInvertido/vectorInvertido.java
 │   ├── ejercicio02MayorElementoVector/mayorElementoVector.java
 │   ├── ejercicio03MatrizDiagonal/matrizDiagonal.java
 │   ├── ejercicio04SumaFilaColumna/sumaFilaColumna.java
