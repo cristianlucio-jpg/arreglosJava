@@ -1,9 +1,9 @@
-package ejercicio05;
+package ejercicio05RegistroUrbanizacion;
 
 import java.util.Scanner;
 
 /**
- * Clase casasPorManzana.
+ * Clase registroUrbanizacion.
  * 
  * Objetivo: Registrar el número de casas por manzana en una urbanización.
  * 
@@ -16,7 +16,7 @@ import java.util.Scanner;
  * 
  * @author Cristian Alexis Lucio Narváez
  */
-public class casasPorManzana {
+public class registroUrbanizacion {
 
     /**
      * Método principal que ejecuta el programa.
@@ -35,7 +35,11 @@ public class casasPorManzana {
 
         System.out.print("Ingrese cantidad de casas por manzana: ");
         int cantidadCasas = teclado.nextInt();
+<<<<<<< HEAD:src/ejercicio05CasasPorManzana/casasPorManzana.java
         teclado.nextLine(); // limpiar buffer antes de leer Strings
+=======
+        teclado.nextLine(); // limpiar buffer antes de leer 
+>>>>>>> 62e0ca5 (actualizacion completa del proyecto arreglosJava con ejercicios corregidos):src/ejercicio05RegistroUrbanizacion/registroUrbanizacion.java
 
         String[][] casasPorManzana = new String[cantidadManzanas][cantidadCasas];
 
@@ -53,7 +57,7 @@ public class casasPorManzana {
         for (int indiceManzana = 0; indiceManzana < cantidadManzanas; indiceManzana++) {
             System.out.print("Manzana " + (indiceManzana + 1) + ": ");
             for (int indiceCasa = 0; indiceCasa < cantidadCasas; indiceCasa++) {
-                System.out.print(casasPorManzana[indiceManzana][indiceCasa] + " ");
+                System.out.printf("\n"+casasPorManzana[indiceManzana][indiceCasa]);
             }
             System.out.println();
         }

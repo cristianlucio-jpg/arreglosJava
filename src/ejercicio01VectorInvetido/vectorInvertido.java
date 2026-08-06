@@ -1,4 +1,4 @@
-package ejercicio01;
+package ejercicio01VectorInvertido;
 
 import java.util.Scanner;
 
@@ -16,7 +16,7 @@ import java.util.Scanner;
  * 
  * @author Cristian Alexis Lucio Narváez
  */
-public class invertirVector {
+public class vectorInvertido {
 
     /**
      * Método principal que ejecuta el programa.
@@ -30,7 +30,7 @@ public class invertirVector {
     public static void main(String[] args) {
         Scanner teclado = new Scanner(System.in);
 
-        System.out.print("Ingrese la cantidad de elementos: ");
+        System.out.print("Ingrese la cantidad de elementos del arreglo: ");
         int cantidadElementos = teclado.nextInt();
 
         double[] vector = new double[cantidadElementos];

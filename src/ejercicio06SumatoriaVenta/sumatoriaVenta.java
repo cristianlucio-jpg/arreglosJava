@@ -1,11 +1,11 @@
-package ejercicio06;
+package ejercicio06SumatoriaVenta;
 
 import java.util.Scanner;
 
 /**
- * Clase ventasTiendas.
+ * Clase sumatoriaVenta.
  * 
- * Objetivo: Registrar ventas de varias cantidadTiendas y calcular el total.
+ * Objetivo: Registrar ventas de varias tiendas y calcular el total.
  * 
  * Contenido temático:
  * - Arreglos bidimensionales: permiten almacenar ventas por tienda y día.
@@ -17,7 +17,7 @@ import java.util.Scanner;
  * 
  * @author Cristian Alexis Lucio Narváez
  */
-public class ventaTienda {
+public class sumatoriaVenta {
 
     /**
      * Método principal que ejecuta el programa.
@@ -40,8 +40,14 @@ public class ventaTienda {
 
         // Se leen las ventas por tienda y día
         for (int indiceTienda = 0; indiceTienda < cantidadTiendas; indiceTienda++) {
+<<<<<<< HEAD:src/ejercicio06VentasTiendas/ventaTienda.java
             for (int indiceDia = 0; indiceDia < cantidadDias; indiceDia++) {
                 System.out.print("Ingrese venta de cantidadTiendas " + (indiceTienda + 1) + " en día " + (indiceDia + 1) + ": ");
+=======
+            for (int indiceDia = 0; indiceDia < cantidadDia; indiceDia++) {
+                System.out.print("Ingrese  valor venta de tienda " 
+                + (indiceTienda + 1) + " en día " + (indiceDia + 1) + ": ");
+>>>>>>> 62e0ca5 (actualizacion completa del proyecto arreglosJava con ejercicios corregidos):src/ejercicio06SumatoriaVenta/sumatoriaVenta.java
                 ventas[indiceTienda][indiceDia] = teclado.nextDouble();
             }
         }

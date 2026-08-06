@@ -31,7 +31,7 @@ public class mayorElementoVector {
     public static void main(String[] args) {
         Scanner teclado = new Scanner(System.in);
 
-        System.out.print("Ingrese la cantidad de elementos: ");
+        System.out.print("Ingrese la cantidad de elementos del arreglo: ");
         int cantidadElementos = teclado.nextInt();
 
         double[] vector = new double[cantidadElementos];
@@ -55,7 +55,7 @@ public class mayorElementoVector {
         }
 
         // Se muestra el resultado final
-        System.out.println("El mayorElemento elemento es: " + mayorElemento);
+        System.out.println("El mayor elemento es: " + mayorElemento);
 
         teclado.close(); // Buen hábito: cerrar el recurso Scanner
     }
