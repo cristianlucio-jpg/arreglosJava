@@ -19,7 +19,7 @@ Forma parte de un portafolio académico y profesional orientado a la práctica d
 
 | Ejercicio              | Clase                     | Descripción |
 |------------------------|---------------------------|-------------|
-| **invertirVector**     | `invertirVector.java`     | Invierte el orden de los elementos de un arreglo. |
+| **vectorInvertido**     | `vectorInvertido.java`     | Invierte el orden de los elementos de un arreglo. |
 | **mayorElementoVector**| `mayorElementoVector.java`| Encuentra el valor máximo en un arreglo. |
 | **matrizDiagonal**     | `matrizDiagonal.java`     | Trabaja con matrices y diagonales principales. |
 | **sumaFilaColumna** | `sumaFilaColumna.java` | Suma elementos por filas y columnas en una matriz. |
